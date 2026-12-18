@@ -5,3 +5,4 @@ scikit-image>=0.21
 pillow
 ipywidgets>=8
 jupyterlab
+opencv-python>=4.5
