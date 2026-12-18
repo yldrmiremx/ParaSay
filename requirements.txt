@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+scikit-image>=0.21
+pillow
+ipywidgets>=8
+jupyterlab
